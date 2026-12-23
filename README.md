@@ -1,8 +1,9 @@
 # Open Grid Monitor
 
-A complete system for high-resolution electrical grid frequency monitoring and data collection, starting with the Continental European grid.
+> [!IMPORTANT]
+> **This project is archived and no longer maintained.** Its mission continues at [EnergyMe](https://www.energyme.net), where European grid frequency data and similar distributed measurements will be made available. The code stays here for reference.
 
-Check out the real-time dashboard [here](https://grafana.opengridmonitor.net/public-dashboards/ad3c54df59d0490daa6cfb120741d50b)!
+A complete system for high-resolution electrical grid frequency monitoring and data collection, starting with the Continental European grid.
 
 ![Grafana dashboard](resources/grafana.png)
 
